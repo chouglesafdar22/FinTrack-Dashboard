@@ -84,6 +84,8 @@ src/
 
 ### Clone Repository
     git clone https://github.com/chouglesafdar22/FinTrack-Dashboard.git
+
+### Move into the project folder
     cd FinTrack-Dashboard
 
 ### Install dependencies
