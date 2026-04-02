@@ -82,22 +82,19 @@ src/
 ```
 ## Setup Instructions
 
-- **Clone Respository**
+### Clone Respository
      git clone https://github.com/chouglesafdar22/FinTrack-Dashboard.git
-
-- **Move into project folder**
      cd finance-dashboard-ui
 
-- **Install dependencies**
+### Install dependencies
      npm install
 
-- **Run development server**
+### Run development server
      npm run dev
 
-- **Open in browser**
+### Open in browser
      http://localhost:3000
 
 ## Vercel Deployed Link
-  
-- https://fin-track-dashboard.vercel.app/
+     https://fin-track-dashboard.vercel.app/
 
