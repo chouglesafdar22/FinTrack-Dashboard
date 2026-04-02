@@ -131,4 +131,4 @@ I used LocalStorage to persist transactions after refresh and improve the realis
 - **The balance trend chart currently uses mock monthly summary data for visual demonstration.**
 
 ## Author
- **By Safdar Chougle**
+   **By Safdar Chougle**
