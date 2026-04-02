@@ -103,3 +103,32 @@ src/
 ### Why Next.js?
 
 I used Next.js with JavaScript because it provides a clean React-based structure, easy project organization, and good scalability while keeping the development workflow simple.
+
+### Why Context API?
+
+I used Context API to avoid prop drilling and manage shared state such as:
+
+- **transactions**
+- **role**
+- **search**
+- **filters**
+- **sorting**
+
+### Why Recharts?
+
+I used Recharts because it is lightweight, easy to integrate with React, and works well for dashboard-style data visualizations.
+
+### Why LocalStorage?
+
+I used LocalStorage to persist transactions after refresh and improve the realism of the app without adding a backend.
+
+## Assumptions
+
+- **This project uses mock/static transaction data as allowed in the assignment.**
+- **No backend or database is used.**
+- **Add Transaction is available only for Admin role.**
+- **Edit/Delete functionality was intentionally kept minimal to maintain clarity and focus on core requirements.**
+- **The balance trend chart currently uses mock monthly summary data for visual demonstration.**
+
+## Author
+ **By Safdar Chougle**
