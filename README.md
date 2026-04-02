@@ -79,3 +79,25 @@ src/
  ┃ ┗ transactions.js
  ┣ utils/
  ┃ ┗ calculations.js
+```
+## Setup Instructions
+
+- **Clone Respository**
+     git clone https://github.com/chouglesafdar22/FinTrack-Dashboard.git
+
+- **Move into project folder**
+     cd finance-dashboard-ui
+
+- **Install dependencies**
+     npm install
+
+- **Run development server**
+     npm run dev
+
+- **Open in browser**
+     http://localhost:3000
+
+## Vercel Deployed Link
+  
+- https://fin-track-dashboard.vercel.app/
+
