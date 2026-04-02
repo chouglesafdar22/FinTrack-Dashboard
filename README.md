@@ -82,19 +82,24 @@ src/
 ```
 ## Setup Instructions
 
-### Clone Respository
-     git clone https://github.com/chouglesafdar22/FinTrack-Dashboard.git
-     cd finance-dashboard-ui
+### Clone Repository
+    git clone https://github.com/chouglesafdar22/FinTrack-Dashboard.git
+    cd FinTrack-Dashboard
 
 ### Install dependencies
-     npm install
+    npm install
 
 ### Run development server
-     npm run dev
+    npm run dev
 
 ### Open in browser
-     http://localhost:3000
+    http://localhost:3000
 
 ## Vercel Deployed Link
-     https://fin-track-dashboard.vercel.app/
+    [Live Demo](https://fin-track-dashboard.vercel.app/)
 
+## Technical Decisions
+
+### Why Next.js?
+
+I used Next.js with JavaScript because it provides a clean React-based structure, easy project organization, and good scalability while keeping the development workflow simple.
