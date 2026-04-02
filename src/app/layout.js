@@ -25,11 +25,10 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body>
-        <Analytics>
-          <FinanceProvider>
-            {children}
-          </FinanceProvider>
-        </Analytics>
+        <FinanceProvider>
+          {children}
+        </FinanceProvider>
+        <Analytics />
       </body>
     </html>
   );
